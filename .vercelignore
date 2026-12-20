@@ -1,0 +1,6 @@
+# Local-only files that must never be uploaded with a Vercel deployment.
+.env
+.env.*
+.vercel
+node_modules
+dist
